@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+data/
+results/synthetic_smoke/
+results/results.zip
+Статья_ВАК_исправленная_по_результатам.docx
+FINAL/
+FINAL_PUBLICATION/
+ВАК Статья 20 стр.docx
+FINAL_GENERATED/
+backup_docx
+backup_3seeds
+_full_text.txt

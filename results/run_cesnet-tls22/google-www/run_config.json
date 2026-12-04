@@ -1,0 +1,66 @@
+{
+  "data": "data\\cesnet-tls22_xs_n200000_seed42_perdate.parquet",
+  "positive": "google-www",
+  "positive_category": "Search",
+  "positive_sweep": "google-www,office-365",
+  "windows": "5,10,20,30",
+  "main_window": 10,
+  "max_wait_ms": 500.0,
+  "c_fp": 20.0,
+  "c_fn": 1.0,
+  "max_train": 30000,
+  "train_sizes": [
+    5000,
+    10000,
+    20000
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": "rf,gb,lr,dt",
+  "jobs": 1,
+  "resume": true,
+  "bootstrap": 500,
+  "folds": 3,
+  "cost_ratios": [
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0
+  ],
+  "observation_cost_legit": 0.2,
+  "observation_cost_target": 0.4,
+  "obs_legit_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "obs_target_grid": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "delay_cost_per_ms": 0.0,
+  "out": "results\\run_cesnet-tls22",
+  "synthetic": false,
+  "input_sha256": "e7935af15b08f8a9346fdc7f4391b04afac52b45538b3467b0e823db5b83c6f5",
+  "selected_model_names": [
+    "Random Forest",
+    "Градиентный бустинг",
+    "Дерево решений",
+    "Логистическая регрессия"
+  ],
+  "calendar_split": true,
+  "n_calendar_groups": 14,
+  "runtime_environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 8,
+    "python": "3.11.9"
+  }
+}
